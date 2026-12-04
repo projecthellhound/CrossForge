@@ -1,0 +1,38 @@
+# Authorization & scope boundaries. CrossForge refuses to operate outside
+# these limits regardless of what --target is passed on the command line.
+# Edit this file (or pass --scope-file) before every new engagement.
+
+# Origins/domains explicitly authorized for testing. Supports exact hosts
+# and "*.example.com" wildcards. The --target host must match one of these.
+#
+# Left empty by default: core/config.py's ScopeGuard then auto-scopes to
+# whatever single host you pass as --target, and nothing else -- the only
+# safe default when you're pointing the agent at one URL at a time. This
+# used to ship hardcoded to ["127.0.0.1"] (a leftover from testing
+# CrossForge itself against local fixtures), which silently blocked every
+# real target with a generic "edit scope.yaml" error. Set this explicitly
+# only when an engagement spans more than one host (e.g. an app plus its
+# separate API subdomain) that should all be in scope together.
+allowed_origins: []
+
+# Path prefixes that are in-scope even under an allowed origin. Empty means
+# "all paths under an allowed origin are in scope".
+allowed_paths: []
+
+# Paths/domains that are always excluded, even under an allowed origin
+# (e.g. real payment, account-deletion, or third-party SSO endpoints you do
+# not want touched by automated validation).
+excluded_paths:
+  - "/logout"
+  - "/account/delete"
+  - "/billing/charge"
+
+excluded_domains: []
+
+# HTTP methods the agent is permitted to use for ACTIVE (state-changing)
+# validation. Passive discovery/analysis is unaffected by this list.
+allowed_methods: [GET, POST, PUT, PATCH, DELETE]
+
+# Require a human to type "yes" before Stage 05/06 (cross-origin attack
+# simulation and controlled validation) runs against the target.
+require_human_approval: true

@@ -1,0 +1,28 @@
+# CrossForge default runtime settings.
+# Values here are overridden by command-line flags; command-line flags win.
+
+timeout: 12
+rps: 3.0
+threads: 4
+depth: 3
+request_budget: 300
+crawl_limit: 100
+replay_count: 5
+output_format: json
+verify_ssl: false
+
+# Stage 03/05 — real Victim/Attacker browser engines
+browser_validation: true
+browser_headless: true
+victim_login_mode: http      # http | browser
+attacker_bind_host: 127.0.0.1
+attacker_bind_port: 0        # 0 = OS-assigned ephemeral port
+max_browser_confirmations: 15
+
+# v2.0 enhancement toggles
+js_mine: true
+framework_depth: 3
+token_scope_test: true
+semantic_hash: true
+samesite_lax_test: true
+retest_budget_mul: 1.5
