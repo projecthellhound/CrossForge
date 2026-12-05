@@ -1,30 +1,5 @@
 """
 crossforge/core/console_ui.py
-
-Enterprise-style CLI presentation layer for CrossForge's seven-stage
-pipeline. Structured after a provided CLI template (hero banner, pipeline
-overview strip, boxed per-stage headers with objective/focus/control-gate
-lines, a findings register panel, and a telemetry closeout panel) --
-adapted to CrossForge's *real* stages and *real* findings.
-
-Important difference from that template: the template was an explicit
-presentation simulator -- synthetic findings, no network I/O, a fixed
-animated progress bar standing in for work that never happened. CrossForge
-does real, variable-duration work (live HTTP/browser traffic against an
-authorized target), so this module:
-  - never fabricates findings, counts, or timings -- every value it prints
-    is read from the orchestrator's actual state after the stage runs;
-  - has no animated progress bar. A bar that fills to 100% on a fixed
-    schedule means something for a simulator; for a real scan it would
-    either lie about progress or (worse) tempt something back toward
-    time.sleep()-based waiting next to live Playwright event dispatch,
-    which is exactly the Stage 06 timing bug this tool already hit once.
-    Real elapsed time, printed after the stage actually finishes, is both
-    simpler and honest;
-  - keeps the existing ok()/warn()/err()/info() line-by-line logging
-    (logging_utils.py) untouched *inside* stage bodies -- this module only
-    owns the hero banner, the pipeline strip, the box drawn immediately
-    before/after each stage, and the two closing panels.
 """
 from __future__ import annotations
 

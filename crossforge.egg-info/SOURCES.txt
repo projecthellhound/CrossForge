@@ -1,3 +1,5 @@
+LICENSE
+README.md
 pyproject.toml
 crossforge/__init__.py
 crossforge/main.py
@@ -14,6 +16,7 @@ crossforge/core/__init__.py
 crossforge/core/assessment_context.py
 crossforge/core/authorization_guard.py
 crossforge/core/config.py
+crossforge/core/console_ui.py
 crossforge/core/event_manager.py
 crossforge/core/hashing.py
 crossforge/core/http_client.py
@@ -48,6 +51,7 @@ crossforge/modules/endpoint_discovery/endpoint_normalizer.py
 crossforge/modules/endpoint_discovery/external_loader.py
 crossforge/modules/reconnaissance/__init__.py
 crossforge/modules/reconnaissance/framework_detector.py
+crossforge/modules/reconnaissance/hellhound_adapter.py
 crossforge/modules/reconnaissance/js_miner.py
 crossforge/modules/reconnaissance/openapi_parser.py
 crossforge/modules/reconnaissance/spa_discovery.py

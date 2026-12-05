@@ -3,9 +3,12 @@ Name: crossforge
 Version: 4.0.0
 Summary: Semi-autonomous CSRF vulnerability assessment & penetration testing agent
 Requires-Python: >=3.10
+License-File: LICENSE
 Requires-Dist: requests>=2.31
 Requires-Dist: beautifulsoup4>=4.12
 Requires-Dist: PyYAML>=6.0
 Requires-Dist: playwright>=1.40
+Requires-Dist: hellhound-spider>=14.5
 Provides-Extra: dev
 Requires-Dist: pytest>=7.4; extra == "dev"
+Dynamic: license-file
