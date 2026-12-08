@@ -6,11 +6,18 @@
   <h1 align="center">CrossForge</h1>
   <p align="center"><b>Semi-Autonomous CSRF Vulnerability Assessment & Validation Agent</b></p>
   <p align="center">Endpoint Discovery · Token & Origin Analysis · Browser-Mediated Cross-Origin Validation</p>
+  
   <p align="center">
-    <img src="https://img.shields.io/badge/version-4.0.0-red?style=flat-square" alt="version"/>
-    <img src="https://img.shields.io/badge/python-3.10+-blue?style=flat-square" alt="python"/>
-    <img src="https://img.shields.io/badge/focus-CSRF%20Security-orange?style=flat-square" alt="focus"/>
-    <img src="https://img.shields.io/badge/use-authorized%20testing-yellow?style=flat-square" alt="authorized use only"/>
+  <img src="https://img.shields.io/badge/version-4.0.0-red?style=flat-square" alt="Version"/>
+  <img src="https://img.shields.io/badge/python-3.10%2B-blue?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/focus-CSRF%20Security-orange?style=flat-square" alt="CSRF Security"/>
+  <img src="https://img.shields.io/badge/framework-Semi--Autonomous-purple?style=flat-square" alt="Architecture"/>
+  <img src="https://img.shields.io/badge/workflow-7--Stage-blueviolet?style=flat-square" alt="Workflow"/>
+  <img src="https://img.shields.io/badge/protocol-HTTP%2FHTTPS-blue?style=flat-square" alt="Protocols"/>
+  <img src="https://img.shields.io/badge/testing-Authorized-yellow?style=flat-square" alt="Authorized Testing"/>
+  <img src="https://img.shields.io/badge/security-Assessment-critical?style=flat-square" alt="Security Assessment"/>
+  <img src="https://img.shields.io/badge/validation-Controlled%20Simulation-success?style=flat-square" alt="Controlled Simulation"/>
+  <img src="https://img.shields.io/badge/project-Project--Hellhound-black?style=flat-square&logo=github" alt="Project-Hellhound"/>
   </p>
 </p>
 
