@@ -7,19 +7,33 @@
   <p align="center"><b>Semi-Autonomous CSRF Vulnerability Assessment & Validation Agent</b></p>
   <p align="center">Endpoint Discovery · Token & Origin Analysis · Browser-Mediated Cross-Origin Validation</p>
   
-  <p align="center">
+ 
+<p align="center">
+  <!-- Project Identity -->
   <img src="https://img.shields.io/badge/version-4.0.0-red?style=flat-square" alt="Version"/>
   <img src="https://img.shields.io/badge/python-3.10%2B-blue?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/project-Project--Hellhound-black?style=flat-square&logo=github" alt="Project-Hellhound"/>
+
+  <!-- Core Focus -->
   <img src="https://img.shields.io/badge/focus-CSRF%20Security-orange?style=flat-square" alt="CSRF Security"/>
   <img src="https://img.shields.io/badge/framework-Semi--Autonomous-purple?style=flat-square" alt="Architecture"/>
   <img src="https://img.shields.io/badge/workflow-7--Stage-blueviolet?style=flat-square" alt="Workflow"/>
-  <img src="https://img.shields.io/badge/protocol-HTTP%2FHTTPS-blue?style=flat-square" alt="Protocols"/>
-  <img src="https://img.shields.io/badge/testing-Authorized-yellow?style=flat-square" alt="Authorized Testing"/>
-  <img src="https://img.shields.io/badge/security-Assessment-critical?style=flat-square" alt="Security Assessment"/>
+
+  <!-- Web Security -->
+  <img src="https://img.shields.io/badge/protocol-HTTP%2FHTTPS-blue?style=flat-square" alt="HTTP HTTPS"/>
+  <img src="https://img.shields.io/badge/security-Cookie%20Analysis-informational?style=flat-square" alt="Cookie Analysis"/>
+  <img src="https://img.shields.io/badge/security-CSRF%20Token%20Analysis-orange?style=flat-square" alt="CSRF Token Analysis"/>
+  <img src="https://img.shields.io/badge/security-Origin%20Validation-blue?style=flat-square" alt="Origin Validation"/>
+  <img src="https://img.shields.io/badge/security-SameSite%20Analysis-purple?style=flat-square" alt="SameSite Analysis"/>
+
+  <!-- Assessment Capabilities -->
+  <img src="https://img.shields.io/badge/capability-Request%20Analysis-critical?style=flat-square" alt="Request Analysis"/>
+  <img src="https://img.shields.io/badge/capability-CSRF%20Detection-red?style=flat-square" alt="CSRF Detection"/>
   <img src="https://img.shields.io/badge/validation-Controlled%20Simulation-success?style=flat-square" alt="Controlled Simulation"/>
-  <img src="https://img.shields.io/badge/project-Project--Hellhound-black?style=flat-square&logo=github" alt="Project-Hellhound"/>
-  </p>
+  <img src="https://img.shields.io/badge/testing-Authorized-yellow?style=flat-square" alt="Authorized Testing"/>
+  <img src="https://img.shields.io/badge/output-Security%20Reporting-lightgrey?style=flat-square" alt="Security Reporting"/>
 </p>
+
 
 ---
 
